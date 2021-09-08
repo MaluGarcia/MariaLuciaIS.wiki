@@ -1,9 +1,8 @@
-Welcome to the MariaLuciaIS wiki!
-Welcome to the BASKET-IMFORMATION wiki!
+Manejo Menú del restaurante
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 |Los usuario dentro de la aplicación podrán buscar o añadir  los activos del inventario de los equipos de computo, con placa, número de años, a quien esta a cargo,Si la placa del activo ya existe no hacer nada.                    |MATEO GONZALEZ | MARIA GARCIA|
+| RQ01 |Los usuario dentro de la aplicación podrán buscar por categoría de bebidas, comida y postres los platos de su interés que se ofrecen en el restaurante.                    |MATEO GONZALEZ | MARIA GARCIA|
 
 
 
