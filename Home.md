@@ -23,7 +23,7 @@ Manejo Menú del restaurante
 
 | Código| Descripción | Usuario Funcional | Desarrollador | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ06 |Los usuario dentro de la aplicación podrán buscar por categoría de bebidas, comida los platos de su interés que se ofrecen en el restaurante.|MATEO GONZALEZ | MARIA GARCIA|
+| RQ06 |Los usuario dentro de la aplicación podrán buscar por categoría la sección de bebidas y comida, los platos que se ofrecen en el restaurante|MATEO GONZALEZ | MARIA GARCIA|
 
 
 ### Proyecto BASKET-IMFORMATION 
